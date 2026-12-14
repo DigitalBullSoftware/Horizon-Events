@@ -12,7 +12,7 @@ from app.update import check as updates
 from app.version import __version__
 
 NOW = datetime(2026, 11, 27, 10, 0)
-PAGE = "https://github.com/putridpunk/Horizon-Events/releases/tag/v9.9.9"
+PAGE = "https://github.com/DigitalBullSoftware/Horizon-Events/releases/tag/v9.9.9"
 
 
 def release(tag="v9.9.9", url=PAGE, body="Fixes things.\n\nAdds things."):
@@ -49,7 +49,7 @@ def test_the_same_or_an_older_release_is_not_an_update(session):
 
 def test_a_release_page_outside_the_project_is_not_trusted(session):
     s = updates.check(session, release(url="https://evil.example/download.exe"), NOW)
-    assert s["url"] == "https://github.com/putridpunk/Horizon-Events/releases/latest"
+    assert s["url"] == "https://github.com/DigitalBullSoftware/Horizon-Events/releases/latest"
     assert "evil" not in json.dumps(s)
 
 

@@ -178,12 +178,12 @@ describe("Updates", () => {
   it("shows a newer version with a link to its page, and installs nothing", async () => {
     mockApiDefaults();
     vi.mocked(api.getUpdateStatus).mockResolvedValue({ ...STATUS, update_available: true, latest: "1.6.0", notes: "Adds things.",
-      url: "https://github.com/putridpunk/Horizon-Events/releases/tag/v1.6.0", checked_at: "2026-11-27T10:00:00" });
+      url: "https://github.com/DigitalBullSoftware/Horizon-Events/releases/tag/v1.6.0", checked_at: "2026-11-27T10:00:00" });
     render(<UpdateCard />);
     const box = await screen.findByRole("group", { name: "Update available" });
     expect(box).toHaveTextContent("Version 1.6.0 is available.");
     const link = within(box).getByRole("link", { name: /See what changed/ });
-    expect(link).toHaveAttribute("href", "https://github.com/putridpunk/Horizon-Events/releases/tag/v1.6.0");
+    expect(link).toHaveAttribute("href", "https://github.com/DigitalBullSoftware/Horizon-Events/releases/tag/v1.6.0");
     expect(link).toHaveAttribute("rel", expect.stringContaining("noopener"));
   });
 

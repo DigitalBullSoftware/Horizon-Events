@@ -20,8 +20,8 @@ from app.database.collector_models import get_setting, set_setting
 from app.domain import utcnow
 from app.version import __version__
 
-RELEASE_API = "https://api.github.com/repos/putridpunk/Horizon-Events/releases/latest"
-RELEASE_PAGE_PREFIX = "https://github.com/putridpunk/Horizon-Events/"
+RELEASE_API = "https://api.github.com/repos/DigitalBullSoftware/Horizon-Events/releases/latest"
+RELEASE_PAGE_PREFIX = "https://github.com/DigitalBullSoftware/Horizon-Events/"
 AUTO_KEY, LAST_KEY = "update_auto", "update_last"
 AUTO_EVERY = timedelta(hours=24)
 MAX_BYTES = 1_000_000

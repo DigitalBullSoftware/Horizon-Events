@@ -10,7 +10,7 @@
 AppId={{6F3B8E52-4C1D-4A7B-9E0A-5D2C7B1F8A34}
 AppName={#AppName}
 AppVersion={#AppVersion}
-AppPublisher=putridpunk
+AppPublisher=Digital Bull
 AppPublisherURL=https://github.com/DigitalBullSoftware/Horizon-Events
 DefaultDirName={autopf}\{#AppName}
 DefaultGroupName={#AppName}
